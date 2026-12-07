@@ -1,0 +1,1269 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5eee5;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.login-card h1 {
+  text-align: center;
+  color: #713d27;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.login-card h1 span {
+  color: #c46b3c;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.login-card h2 {
+  color: #3b302a;
+  font-size: 23px;
+  margin-bottom: 25px;
+}
+
+.login-card label {
+  display: block;
+  margin-bottom: 8px;
+  color: #51443d;
+  font-weight: bold;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 22px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 14px;
+  background: #a65332;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background: #824027;
+}
+
+.register-text {
+  text-align: center;
+  margin-top: 25px;
+  color: #777;
+  font-size: 14px;
+}
+
+.register-text a {
+  color: #a65332;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* KALASETU HOMEPAGE */
+
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #faf6ef;
+  color: #38271f;
+  overflow: hidden;
+}
+
+.home-navbar {
+  width: 100%;
+  min-height: 85px;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #fffdf9;
+  border-bottom: 1px solid #eadfd2;
+}
+
+.home-navbar h1 {
+  font-size: 30px;
+  color: #75432e;
+  white-space: nowrap;
+}
+
+.home-navbar h1 span {
+  color: #c4774c;
+}
+
+.home-navbar div {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.home-navbar a {
+  text-decoration: none;
+  color: #59483d;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.home-navbar a:hover {
+  color: #bd7048;
+}
+
+.home-navbar button,
+.home-hero button {
+  background: #a65332;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.home-hero {
+  min-height: 490px;
+  padding: 90px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    linear-gradient(90deg, #f1dfca 0%, #f5e9da 65%, #e8c9ad 100%);
+}
+
+.home-hero > p:first-child {
+  color: #a65332;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.home-hero h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.2;
+  max-width: 800px;
+  color: #4c3022;
+  margin-bottom: 22px;
+}
+
+.home-hero > p:nth-of-type(2) {
+  max-width: 570px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #70594b;
+  margin-bottom: 30px;
+}
+
+.home-hero button {
+  padding: 15px 30px;
+  font-weight: bold;
+}
+
+.home-features {
+  padding: 75px 7%;
+  text-align: center;
+}
+
+.home-features > h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #593a2a;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.feature-grid > div {
+  background: #fffdf9;
+  padding: 35px 22px;
+  min-height: 180px;
+  border: 1px solid #eadfd2;
+  border-radius: 14px;
+  text-align: left;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-grid > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(91, 58, 42, 0.1);
+}
+
+.feature-grid h3 {
+  font-family: Georgia, serif;
+  color: #a65332;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.feature-grid p {
+  color: #746258;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+  .home-navbar {
+    flex-direction: column;
+  }
+
+  .home-navbar div {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .home-hero {
+    padding: 65px 7%;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-navbar div {
+    gap: 12px;
+  }
+}
+
+/* KALASETU CULTURAL HERITAGE THEME */
+
+.home-page {
+  background: #faf5eb;
+  color: #3e2b20;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Navigation */
+
+.home-navbar {
+  background: #fffaf1;
+  padding: 20px 6%;
+  min-height: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  border-bottom: 1px solid #e8d8c4;
+}
+
+.home-navbar h1 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: #70432d;
+}
+
+.home-navbar h1 span {
+  color: #b96b3e;
+}
+
+.home-navbar div {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+
+.home-navbar a {
+  text-decoration: none;
+  color: #594334;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.home-navbar a:hover {
+  color: #b96b3e;
+}
+
+.home-navbar button,
+.home-hero button {
+  background: #914b30;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 13px 23px;
+  cursor: pointer;
+}
+
+/* Hero */
+
+.home-hero {
+  min-height: 540px;
+  padding: 90px 9%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    linear-gradient(100deg, #e9d3b8, #f5e8d5 65%, #ddbd9d);
+}
+
+.home-hero p:first-child {
+  color: #985333;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.home-hero h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.2;
+  color: #4a2c1e;
+  margin-bottom: 25px;
+}
+
+.home-hero p:nth-of-type(2) {
+  max-width: 580px;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #705747;
+  margin-bottom: 30px;
+}
+
+.home-hero button {
+  padding: 15px 30px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Heritage Introduction */
+
+.heritage-section {
+  padding: 85px 10%;
+  text-align: center;
+  background: #fffaf2;
+}
+
+.section-label {
+  color: #a45c38;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.heritage-section h2,
+.home-features > h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(29px, 4vw, 40px);
+  color: #583727;
+  margin-bottom: 25px;
+}
+
+.heritage-section > p:last-child {
+  max-width: 750px;
+  margin: auto;
+  color: #725b4c;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+/* Features */
+
+.home-features {
+  padding: 85px 7%;
+  text-align: center;
+  background: #f4eadb;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 23px;
+  margin-top: 45px;
+}
+
+.feature-grid > div {
+  background: #fffaf2;
+  padding: 35px 23px;
+  min-height: 225px;
+  border-radius: 12px;
+  border: 1px solid #e7d5c0;
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+.feature-grid > div:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(75, 45, 28, 0.12);
+}
+
+.feature-grid span {
+  font-size: 35px;
+}
+
+.feature-grid h3 {
+  font-family: Georgia, serif;
+  color: #965331;
+  font-size: 21px;
+  margin: 18px 0 13px;
+}
+
+.feature-grid p {
+  color: #715c4e;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Footer */
+.home-footer {
+  background: #493023;
+  color: #fff3e5;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.home-footer h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.home-footer p {
+  color: #e4cbb2;
+  margin-top: 10px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 850px) {
+  .home-navbar {
+    flex-direction: column;
+  }
+
+  .home-navbar div {
+    justify-content: center;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero {
+    padding: 65px 7%;
+  }
+
+  .home-navbar div {
+    gap: 13px;
+  }
+}
+
+/* HERO IMAGE REDESIGN */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 65px 7%;
+  background: #f3e5d2;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 180px 180px 15px 15px;
+  box-shadow: 0 15px 35px rgba(70, 40, 20, 0.18);
+}
+
+@media (max-width: 750px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image img {
+    height: 320px;
+  }
+}
+
+/* TRADITIONAL CRAFT GALLERY */
+
+.craft-gallery {
+  padding: 85px 7%;
+  background: #fffaf2;
+  text-align: center;
+}
+
+.craft-gallery h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #583727;
+  margin-bottom: 18px;
+}
+
+.gallery-description {
+  max-width: 650px;
+  margin: 0 auto 45px;
+  color: #725b4c;
+  line-height: 1.8;
+}
+
+.craft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  text-align: left;
+}
+
+.craft-card {
+  background: #faf5eb;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e7d5c0;
+  transition: 0.3s ease;
+}
+
+.craft-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(75, 45, 28, 0.12);
+}
+
+.craft-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.craft-info {
+  padding: 22px;
+}
+
+.craft-info h3 {
+  font-family: Georgia, serif;
+  color: #965331;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.craft-info p {
+  color: #725b4c;
+}
+
+@media (max-width: 750px) {
+  .craft-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ARTISAN PROFILES */
+
+.artisan-section {
+  padding: 85px 7%;
+  background: #f4eadb;
+  text-align: center;
+}
+
+.artisan-section h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #583727;
+  margin-bottom: 18px;
+}
+
+.artisan-description {
+  color: #725b4c;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  line-height: 1.8;
+}
+
+.artisan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  text-align: left;
+}
+
+.artisan-card {
+  background: #fffaf2;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e7d5c0;
+  transition: 0.3s ease;
+}
+
+.artisan-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(75, 45, 28, 0.12);
+}
+
+.artisan-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.artisan-info {
+  padding: 23px;
+}
+
+.artisan-info h3 {
+  font-family: Georgia, serif;
+  color: #965331;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.artisan-info p {
+  color: #725b4c;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.artisan-info span {
+  display: block;
+  color: #a45c38;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 750px) {
+  .artisan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* DISCOVER ARTISANS SECTION */
+
+.discover-section {
+  padding: 85px 7%;
+  background: #fffaf2;
+  text-align: center;
+}
+
+.discover-section h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #583727;
+  margin-bottom: 18px;
+}
+
+.discover-description {
+  color: #725b4c;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  line-height: 1.8;
+}
+
+.discover-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: left;
+}
+
+.discover-card {
+  background: #f4eadb;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e7d5c0;
+  transition: 0.3s ease;
+}
+
+.discover-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(75, 45, 28, 0.12);
+}
+
+.discover-card h3 {
+  color: #965331;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.discover-card p {
+  color: #725b4c;
+  line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+  .discover-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* LEARN TRADITIONAL ARTS */
+
+.learn-section {
+  padding: 85px 7%;
+  background: #f4eadb;
+  text-align: center;
+}
+
+.learn-section h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #583727;
+  margin-bottom: 18px;
+}
+
+.learn-description {
+  color: #725b4c;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  line-height: 1.8;
+}
+
+.learn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: left;
+}
+
+.learn-card {
+  background: #fffaf2;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e7d5c0;
+}
+
+.learn-card h3 {
+  color: #965331;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.learn-card p {
+  color: #725b4c;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.learn-card span {
+  display: block;
+  color: #965331;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.learn-card button {
+  background: #965331;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.learn-card button:hover {
+  background: #583727;
+}
+
+@media (max-width: 750px) {
+  .learn-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* KALASETU LEARNING REQUEST FORM */
+
+.learning-form {
+  max-width: 550px;
+  margin: 50px auto 20px;
+  padding: 35px;
+  background: #fffaf2;
+  border: 1px solid #dfc6a9;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(75, 45, 28, 0.12);
+  text-align: center;
+}
+
+.learning-form h2 {
+  font-family: Georgia, serif;
+  color: #583727;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.learning-form h3 {
+  color: #a45c38;
+  margin-bottom: 25px;
+}
+
+.learning-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.learning-form input,
+.learning-form select,
+.learning-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d8c1a8;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.learning-form input:focus,
+.learning-form select:focus,
+.learning-form textarea:focus {
+  border-color: #965331;
+  box-shadow: 0 0 0 2px rgba(150, 83, 49, 0.12);
+}
+
+.learning-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.learning-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #965331;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.learning-form button:hover {
+  background: #583727;
+}
+
+@media (max-width: 600px) {
+  .learning-form {
+    margin: 30px 12px;
+    padding: 22px;
+  }
+}
+
+/* SHOP HANDMADE SECTION */
+
+.shop-section {
+  padding: 85px 7%;
+  background: #fffaf2;
+  text-align: center;
+}
+
+.shop-section h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #583727;
+  margin-bottom: 18px;
+}
+
+.shop-description {
+  color: #725b4c;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  line-height: 1.8;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  text-align: left;
+}
+
+.product-card {
+  background: #f4eadb;
+  border: 1px solid #e7d5c0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(75, 45, 28, 0.12);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-info h3 {
+  color: #965331;
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+.product-info p {
+  color: #725b4c;
+  line-height: 1.6;
+  min-height: 48px;
+}
+
+.product-info h4 {
+  color: #583727;
+  font-size: 20px;
+  margin: 15px 0;
+}
+
+.product-info button {
+  width: 100%;
+  padding: 12px;
+  background: #965331;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background: #583727;
+}
+
+@media (max-width: 900px) {
+  .shop-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Collaborate Section */
+
+.collaborate-section {
+  padding: 70px 8%;
+  background: #f5f0e6;
+  text-align: center;
+}
+
+.collaborate-section h2 {
+  font-size: 32px;
+  color: #593b25;
+  margin-bottom: 15px;
+}
+
+.collaborate-section > p {
+  color: #6b6258;
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+
+.collaborate-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.collaborate-card h3 {
+  text-align: center;
+  color: #593b25;
+  margin-bottom: 25px;
+}
+
+.collaborate-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.collaborate-card label {
+  font-weight: 600;
+  color: #493725;
+}
+
+.collaborate-card input,
+.collaborate-card select,
+.collaborate-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d8c9b5;
+  border-radius: 7px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.collaborate-card button {
+  padding: 13px;
+  background: #765033;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.collaborate-card button:hover {
+  background: #593b25;
+}
+
+/* My Account Section */
+
+.account-section {
+  padding: 70px 8%;
+  background: #fffaf1;
+  text-align: center;
+}
+
+.account-section h2 {
+  font-size: 32px;
+  color: #593b25;
+  margin-bottom: 12px;
+}
+
+.account-section > p {
+  color: #75685b;
+  margin-bottom: 35px;
+}
+
+.account-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.account-option {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  border: 1px solid #eee1d0;
+  transition: transform 0.3s ease;
+}
+
+.account-option:hover {
+  transform: translateY(-5px);
+}
+
+.account-option h3 {
+  color: #765033;
+  margin-bottom: 12px;
+}
+
+.account-option p {
+  color: #6b6258;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .account-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Artisan Dashboard */
+
+.dashboard-section {
+  padding: 70px 8%;
+  background: #f5f0e6;
+  text-align: center;
+}
+
+.dashboard-section h2 {
+  font-size: 32px;
+  color: #593b25;
+  margin-bottom: 12px;
+}
+
+.dashboard-section > p {
+  color: #75685b;
+  margin-bottom: 35px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  border: 1px solid #eee1d0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.dashboard-card h3 {
+  color: #765033;
+  margin-bottom: 12px;
+}
+
+.dashboard-card p {
+  color: #6b6258;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.dashboard-card span {
+  color: #765033;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.orders-section {
+  padding: 70px 8%;
+  background: #f8f2e8;
+  text-align: center;
+}
+
+.orders-section h2 {
+  font-size: 36px;
+  color: #49301f;
+  margin-bottom: 30px;
+}
+
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.order-card {
+  background: #fffaf2;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #dfc8a8;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.order-card h3 {
+  color: #8b542e;
+  margin-bottom: 15px;
+}
+
+.order-card p {
+  margin: 10px 0;
+  color: #493b30;
+}
+.learning-form-section {
+  padding: 60px 8%;
+  background: #f8f2e8;
+  text-align: center;
+}
+
+.learning-form-section h2 {
+  color: #49301f;
+  margin-bottom: 25px;
+}
+
+.learning-form-section form {
+  max-width: 550px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.learning-form-section input,
+.learning-form-section textarea,
+.learning-form-section select {
+  padding: 13px;
+  border: 1px solid #c9ad8c;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.learning-form-section textarea {
+  min-height: 100px;
+}
+
+.learning-form-section button {
+  padding: 13px;
+  background: #79502f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
